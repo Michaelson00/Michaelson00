@@ -58,6 +58,14 @@ Led a team that built a network intrusion detection system with ML on public dat
 
 [See all my projects →](https://kelvinapau.vercel.app/projects.html)
 
+## GitHub analytics
+
+<div align="center">
+
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="720">
+
+</div>
+
 ## Looking for an intern who works with real data?
 
 I am open to internships in data and AI. Send me a message, or have a look at my CV first.

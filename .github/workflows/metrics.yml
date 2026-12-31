@@ -51,4 +51,10 @@ jobs:
           plugin_stars: yes
           plugin_stars_limit: 4
 
+          extras_css: |
+            svg { background: #0b0b0c; border-radius: 14px; color: #b4b4bb; }
+            h1, h2, h3, h1 *, h2 *, h3 * { color: #ff8a55 !important; }
+            h1 svg, h2 svg, h3 svg { fill: #ff6a2b !important; }
+            .field svg { fill: #ff6a2b; }
+
           output_action: commit
