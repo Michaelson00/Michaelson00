@@ -3,14 +3,16 @@
 # KNXN
 ### KELVIN KWABENA APAU
 
-**DATA SCIENTIST & MACHINE LEARNING ENGINEER**
+**DATA SCIENCE STUDENT & ASPIRING AI ENGINEER**
 
 Turning complex data into real-world decisions
 with machine learning.
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Michaelson00-181717?style=for-the-badge&logo=github)](https://github.com/Michaelson00)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://kevap.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kelvin-apau-a300a73b3)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kelvinapau00@gmail.com)
 
 </div>
 
@@ -18,7 +20,7 @@ with machine learning.
 
 ## ABOUT ME
 
-I'm Kelvin, a Data Science and Analytics student passionate about using data, mathematics and intelligent systems to solve real-world problems.
+I'm Kelvin, a BSc Data Science and Analytics student at Ghana Communication Technology University, passionate about using data, mathematics and intelligent systems to solve real-world problems.
 
 My interests lie in:
 
@@ -46,6 +48,8 @@ I'm constantly learning, experimenting and building projects to strengthen my te
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 **Development Tools**
 
@@ -68,15 +72,13 @@ I'm constantly learning, experimenting and building projects to strengthen my te
 
 ### 01. NYC Airbnb Exploratory Data Analysis
 
-Exploring Airbnb listings in New York City to identify patterns, relationships and insights through data analysis.
+Cleaned and analysed New York City listings. Found little price difference across room types and boroughs, and almost no link between price and number of reviews.
 
 [View Repository →](https://github.com/Michaelson00/nyc-airbnb-eda)
 
 ### 02. Ghana CPI & Inflation Analysis
 
-Analysing Ghana's Consumer Price Index to understand inflation trends and changes in consumer prices.
-
-*Repository link coming soon.*
+Analysed Consumer Price Index data from the Ghana Statistical Service. Year on year inflation peaked at 54.17% in December 2022 and averaged 40.28% in 2023.
 
 ### 03. Network Intrusion Detection Lab
 
@@ -90,7 +92,7 @@ Exploring network traffic, attack simulation and intrusion detection through dat
 
 <div align="center">
 
-<img src="./metrics.svg" alt="GitHub Metrics" width="100%">
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%">
 
 </div>
 
@@ -100,7 +102,9 @@ Exploring network traffic, attack simulation and intrusion detection through dat
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Michaelson00)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://kevap.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kelvin-apau-a300a73b3)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kelvinapau00@gmail.com)
 
 <br/>
 
