@@ -32,6 +32,12 @@ jobs:
           config_display: large
           config_output: svg
 
+          extras_css: |
+            svg { background: #0b0b0c !important; border-radius: 18px; }
+            div, span, footer, .field { color: #d6d6d8 !important; }
+            h1, h2, h3, h2 span, h3 span { color: #ff8a55 !important; }
+            h1 svg, h2 svg, h3 svg, .field svg { fill: #ff6a2b !important; }
+
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
