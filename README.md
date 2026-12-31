@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./hero.svg" alt="Open to internships. Data science that actually delivers. Kelvin Apau, third year BSc Data Science and Analytics student at Ghana Communication Technology University." width="720">
+<img src="./hero.svg" alt="Open to internships. Data science that actually delivers. Kelvin Apau, third year BSc Data Science and Analytics student at Ghana Communication Technology University." width="75%">
 
 [![See my projects](https://img.shields.io/badge/See_my_projects-ff6a2b?style=for-the-badge)](https://kelvinapau.vercel.app/projects.html)
 [![Download CV](https://img.shields.io/badge/Download_CV-141416?style=for-the-badge)](https://kelvinapau.vercel.app/Kelvin-Apau-CV.pdf)
 [![Contact me](https://img.shields.io/badge/Contact_me-141416?style=for-the-badge)](https://kelvinapau.vercel.app/contact.html)
 
-<img src="./stats.svg" alt="8 data and ML projects, 2 robotics systems built, 2 Best Student awards, Year 3 BSc Data Science." width="720">
+<img src="./stats.svg" alt="8 data and ML projects, 2 robotics systems built, 2 Best Student awards, Year 3 BSc Data Science." width="75%">
 
 </div>
 
@@ -20,7 +20,7 @@ Now I study Data Science and Analytics at GCTU and bring the same attitude to da
 
 <div align="center">
 
-<img src="./skills.svg" alt="Data analysis: Python, pandas, NumPy, SQL. Charts: Matplotlib, Seaborn. Robotics and IoT: DIPCA, OPTIMO. Web and tools: Git, GitHub, Vercel, HTML, CSS, JavaScript. Cloud: AWS IAM, EC2, RDS, S3, CloudWatch." width="720">
+<img src="./skills.svg" alt="Data analysis: Python, pandas, NumPy, SQL. Charts: Matplotlib, Seaborn. Robotics and IoT: DIPCA, OPTIMO. Web and tools: Git, GitHub, Vercel, HTML, CSS, JavaScript. Cloud: AWS IAM, EC2, RDS, S3, CloudWatch." width="75%">
 
 </div>
 
@@ -62,9 +62,9 @@ Led a team that built a network intrusion detection system with ML on public dat
 
 <div align="center">
 
-<img src="./activity.svg" alt="Commits, pull requests, issues and best streak over the last year" width="720">
+<img src="./activity.svg" alt="Commits, pull requests, issues and best streak over the last year" width="75%">
 
-<img src="./contributions.svg" alt="Bar chart of contributions by month" width="720">
+<img src="./contributions.svg" alt="Bar chart of contributions by month" width="75%">
 
 </div>
 
