@@ -62,7 +62,7 @@ Led a team that built a network intrusion detection system with ML on public dat
 
 <div align="center">
 
-<img src="./github-metrics.svg" alt="GitHub Metrics" width="720">
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="480">
 
 </div>
 
